@@ -1,0 +1,39 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;line-height:1.6;background:#f9fafb;color:#333;}
+
+/* HEADER */
+header{background:linear-gradient(135deg,#004d40,#2e8b57);color:#fff;text-align:center;padding:80px 20px;border-bottom-radius:60px;box-shadow:0 6px 20px rgba(0,0,0,0.15);}
+header h1{font-size:3em;font-weight:700;margin-bottom:10px;}
+header p{font-size:1.2em;opacity:0.9;}
+
+/* NAV */
+nav{background:#fff;text-align:center;position:sticky;top:0;box-shadow:0 3px 10px rgba(0,0,0,0.1);z-index:10;padding:15px;}
+nav a{text-decoration:none;color:#00695c;font-weight:600;margin:0 15px;padding:6px 12px;border-radius:25px;transition:.3s;}
+nav a:hover{background:#00695c;color:#fff;}
+
+/* SECTION */
+section{padding:60px 20px;text-align:center;}
+section h2{color:#00695c;margin-bottom:25px;font-size:2.2em;}
+section p{color:#555;font-size:1em;max-width:800px;margin:0 auto;line-height:1.7;}
+
+/* GRID CARDS */
+.grid{display:grid;gap:30px;max-width:1100px;margin:0 auto;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.card{background:#fff;border-radius:20px;padding:25px;box-shadow:0 5px 15px rgba(0,0,0,0.1);}
+.card h3{color:#2e8b57;margin-bottom:10px;}
+.card b{color:#2e8b57;}
+
+/* BUTTON */
+.btn{display:inline-block;padding:10px 25px;border-radius:25px;background:#00695c;color:#fff;text-decoration:none;font-weight:600;transition:.3s;margin-top:15px;}
+.btn:hover{background:#004d40;}
+
+/* CONTACT */
+#kontak{background:linear-gradient(135deg,#004d40,#2e8b57);color:#f0fdf4;border-top-radius:60px;}
+#kontak p{margin:8px 0;color:#d0f0da;}
+#kontak .btn{background:#f0fdf4;color:#00695c;border:2px solid #f0fdf4;}
+#kontak .btn:hover{background:#c8e6c9;color:#004d40;border-color:#c8e6c9;}
+
+/* FOOTER */
+footer{background:#00332b;color:#c8e6c9;text-align:center;padding:20px;font-size:0.95em;letter-spacing:.5px;}
+
+/* RESPONSIVE */
+@media(max-width:600px){header h1{font-size:2.2em;} section h2{font-size:1.6em;}}
